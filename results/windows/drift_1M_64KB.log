@@ -1,0 +1,301 @@
+alex on synthetic:lognormal [hotrange, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.405 s
+  throughput  6.318 Mops/s
+  latency     p50 100 ns  p99 1400 ns  p99.9 9600 ns
+  memory      index 3.05 MB  data 45.99 MB  (process peak 143 MB)
+alex on synthetic:lognormal [hotrange, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.404 s
+  throughput  7.136 Mops/s
+  latency     p50 100 ns  p99 1300 ns  p99.9 5300 ns
+  memory      index 2.59 MB  data 46.10 MB  (process peak 143 MB)
+alex on synthetic:lognormal [hotrange, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.401 s
+  throughput  6.749 Mops/s
+  latency     p50 100 ns  p99 1300 ns  p99.9 7400 ns
+  memory      index 2.73 MB  data 45.81 MB  (process peak 135 MB)
+alex on synthetic:lognormal [hotrange, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.400 s
+  throughput  7.333 Mops/s
+  latency     p50 100 ns  p99 1200 ns  p99.9 4500 ns
+  memory      index 2.29 MB  data 45.87 MB  (process peak 135 MB)
+alex on synthetic:lognormal [hotrange, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.418 s
+  throughput  6.870 Mops/s
+  latency     p50 100 ns  p99 600 ns  p99.9 8200 ns
+  memory      index 2.08 MB  data 46.01 MB  (process peak 143 MB)
+alex on synthetic:lognormal [hotrange, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.412 s
+  throughput  7.518 Mops/s
+  latency     p50 100 ns  p99 500 ns  p99.9 6700 ns
+  memory      index 1.86 MB  data 46.05 MB  (process peak 143 MB)
+alex on synthetic:lognormal [hotrange, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.412 s
+  throughput  6.269 Mops/s
+  latency     p50 100 ns  p99 1100 ns  p99.9 6900 ns
+  memory      index 2.96 MB  data 46.15 MB  (process peak 135 MB)
+alex on synthetic:lognormal [hotrange, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.412 s
+  throughput  6.719 Mops/s
+  latency     p50 100 ns  p99 900 ns  p99.9 4700 ns
+  memory      index 2.61 MB  data 46.59 MB  (process peak 135 MB)
+alex on synthetic:lognormal [hotrange, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.403 s
+  throughput  6.538 Mops/s
+  latency     p50 100 ns  p99 1000 ns  p99.9 7500 ns
+  memory      index 2.63 MB  data 46.03 MB  (process peak 143 MB)
+alex on synthetic:lognormal [hotrange, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.401 s
+  throughput  6.963 Mops/s
+  latency     p50 100 ns  p99 600 ns  p99.9 5700 ns
+  memory      index 2.30 MB  data 46.48 MB  (process peak 143 MB)
+alex on synthetic:lognormal [hotrange, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.417 s
+  throughput  6.490 Mops/s
+  latency     p50 100 ns  p99 500 ns  p99.9 7100 ns
+  memory      index 2.09 MB  data 46.07 MB  (process peak 143 MB)
+alex on synthetic:lognormal [hotrange, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.414 s
+  throughput  6.874 Mops/s
+  latency     p50 100 ns  p99 500 ns  p99.9 5400 ns
+  memory      index 1.90 MB  data 46.37 MB  (process peak 143 MB)
+alex on synthetic:lognormal [hotrange, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.411 s
+  throughput  6.035 Mops/s
+  latency     p50 100 ns  p99 1100 ns  p99.9 8100 ns
+  memory      index 2.94 MB  data 45.81 MB  (process peak 135 MB)
+alex on synthetic:lognormal [hotrange, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.411 s
+  throughput  5.918 Mops/s
+  latency     p50 100 ns  p99 1000 ns  p99.9 4400 ns
+  memory      index 2.64 MB  data 46.10 MB  (process peak 135 MB)
+alex on synthetic:lognormal [hotrange, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.402 s
+  throughput  6.249 Mops/s
+  latency     p50 100 ns  p99 900 ns  p99.9 7000 ns
+  memory      index 2.61 MB  data 45.66 MB  (process peak 143 MB)
+alex on synthetic:lognormal [hotrange, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.403 s
+  throughput  6.075 Mops/s
+  latency     p50 100 ns  p99 800 ns  p99.9 4400 ns
+  memory      index 2.34 MB  data 46.05 MB  (process peak 143 MB)
+alex on synthetic:lognormal [hotrange, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.414 s
+  throughput  6.307 Mops/s
+  latency     p50 100 ns  p99 600 ns  p99.9 10600 ns
+  memory      index 2.14 MB  data 45.47 MB  (process peak 143 MB)
+alex on synthetic:lognormal [hotrange, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.416 s
+  throughput  6.076 Mops/s
+  latency     p50 100 ns  p99 700 ns  p99.9 5500 ns
+  memory      index 1.91 MB  data 45.64 MB  (process peak 143 MB)
+alex on synthetic:lognormal [drift, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.409 s
+  throughput  6.312 Mops/s
+  latency     p50 100 ns  p99 400 ns  p99.9 7400 ns
+  memory      index 2.72 MB  data 46.10 MB  (process peak 143 MB)
+alex on synthetic:lognormal [drift, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.408 s
+  throughput  6.560 Mops/s
+  latency     p50 100 ns  p99 400 ns  p99.9 4400 ns
+  memory      index 2.68 MB  data 46.18 MB  (process peak 143 MB)
+alex on synthetic:lognormal [drift, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.399 s
+  throughput  6.370 Mops/s
+  latency     p50 100 ns  p99 400 ns  p99.9 7400 ns
+  memory      index 2.42 MB  data 46.21 MB  (process peak 135 MB)
+alex on synthetic:lognormal [drift, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.399 s
+  throughput  6.562 Mops/s
+  latency     p50 100 ns  p99 500 ns  p99.9 5700 ns
+  memory      index 2.37 MB  data 46.32 MB  (process peak 135 MB)
+alex on synthetic:lognormal [drift, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.408 s
+  throughput  6.280 Mops/s
+  latency     p50 100 ns  p99 400 ns  p99.9 1300 ns
+  memory      index 1.98 MB  data 46.39 MB  (process peak 143 MB)
+alex on synthetic:lognormal [drift, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.409 s
+  throughput  6.563 Mops/s
+  latency     p50 100 ns  p99 400 ns  p99.9 800 ns
+  memory      index 1.95 MB  data 46.40 MB  (process peak 143 MB)
+alex on synthetic:lognormal [drift, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.409 s
+  throughput  6.204 Mops/s
+  latency     p50 100 ns  p99 400 ns  p99.9 8000 ns
+  memory      index 2.72 MB  data 46.38 MB  (process peak 135 MB)
+alex on synthetic:lognormal [drift, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.408 s
+  throughput  6.389 Mops/s
+  latency     p50 100 ns  p99 500 ns  p99.9 4500 ns
+  memory      index 2.68 MB  data 46.43 MB  (process peak 135 MB)
+alex on synthetic:lognormal [drift, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.397 s
+  throughput  6.333 Mops/s
+  latency     p50 100 ns  p99 400 ns  p99.9 7800 ns
+  memory      index 2.42 MB  data 46.57 MB  (process peak 143 MB)
+alex on synthetic:lognormal [drift, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.398 s
+  throughput  6.547 Mops/s
+  latency     p50 100 ns  p99 500 ns  p99.9 5100 ns
+  memory      index 2.37 MB  data 46.72 MB  (process peak 143 MB)
+alex on synthetic:lognormal [drift, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.409 s
+  throughput  6.330 Mops/s
+  latency     p50 100 ns  p99 400 ns  p99.9 4900 ns
+  memory      index 1.98 MB  data 46.50 MB  (process peak 143 MB)
+alex on synthetic:lognormal [drift, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.411 s
+  throughput  6.451 Mops/s
+  latency     p50 100 ns  p99 500 ns  p99.9 1700 ns
+  memory      index 1.95 MB  data 46.61 MB  (process peak 143 MB)
+alex on synthetic:lognormal [drift, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.411 s
+  throughput  7.738 Mops/s
+  latency     p50 100 ns  p99 300 ns  p99.9 9400 ns
+  memory      index 2.71 MB  data 44.90 MB  (process peak 135 MB)
+alex on synthetic:lognormal [drift, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.411 s
+  throughput  8.678 Mops/s
+  latency     p50 100 ns  p99 300 ns  p99.9 8000 ns
+  memory      index 2.61 MB  data 44.48 MB  (process peak 135 MB)
+alex on synthetic:lognormal [drift, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.404 s
+  throughput  7.835 Mops/s
+  latency     p50 100 ns  p99 300 ns  p99.9 6900 ns
+  memory      index 2.41 MB  data 44.75 MB  (process peak 135 MB)
+alex on synthetic:lognormal [drift, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.402 s
+  throughput  8.608 Mops/s
+  latency     p50 100 ns  p99 300 ns  p99.9 6500 ns
+  memory      index 2.31 MB  data 44.34 MB  (process peak 135 MB)
+alex on synthetic:lognormal [drift, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.412 s
+  throughput  7.531 Mops/s
+  latency     p50 100 ns  p99 300 ns  p99.9 7000 ns
+  memory      index 1.95 MB  data 45.62 MB  (process peak 135 MB)
+alex on synthetic:lognormal [drift, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.412 s
+  throughput  7.951 Mops/s
+  latency     p50 100 ns  p99 300 ns  p99.9 4400 ns
+  memory      index 1.93 MB  data 45.38 MB  (process peak 135 MB)
+alex on synthetic:lognormal [drift, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.413 s
+  throughput  8.313 Mops/s
+  latency     p50 100 ns  p99 900 ns  p99.9 7400 ns
+  memory      index 2.80 MB  data 47.58 MB  (process peak 135 MB)
+alex on synthetic:lognormal [drift, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.411 s
+  throughput  8.909 Mops/s
+  latency     p50 100 ns  p99 900 ns  p99.9 5200 ns
+  memory      index 2.59 MB  data 47.60 MB  (process peak 135 MB)
+alex on synthetic:lognormal [drift, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.402 s
+  throughput  8.144 Mops/s
+  latency     p50 100 ns  p99 1200 ns  p99.9 8400 ns
+  memory      index 2.57 MB  data 47.53 MB  (process peak 135 MB)
+alex on synthetic:lognormal [drift, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.401 s
+  throughput  9.065 Mops/s
+  latency     p50 100 ns  p99 1100 ns  p99.9 4600 ns
+  memory      index 2.28 MB  data 47.55 MB  (process peak 135 MB)
+alex on synthetic:lognormal [drift, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.412 s
+  throughput  8.170 Mops/s
+  latency     p50 100 ns  p99 400 ns  p99.9 8500 ns
+  memory      index 1.96 MB  data 47.79 MB  (process peak 135 MB)
+alex on synthetic:lognormal [drift, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.413 s
+  throughput  9.173 Mops/s
+  latency     p50 100 ns  p99 300 ns  p99.9 7000 ns
+  memory      index 1.86 MB  data 47.80 MB  (process peak 135 MB)
+alex on synthetic:lognormal [drift, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.417 s
+  throughput  7.930 Mops/s
+  latency     p50 100 ns  p99 900 ns  p99.9 6800 ns
+  memory      index 3.07 MB  data 45.67 MB  (process peak 135 MB)
+alex on synthetic:lognormal [drift, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.415 s
+  throughput  6.655 Mops/s
+  latency     p50 100 ns  p99 1100 ns  p99.9 3600 ns
+  memory      index 2.65 MB  data 45.76 MB  (process peak 135 MB)
+alex on synthetic:lognormal [drift, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.405 s
+  throughput  7.847 Mops/s
+  latency     p50 100 ns  p99 800 ns  p99.9 6600 ns
+  memory      index 2.71 MB  data 45.41 MB  (process peak 135 MB)
+alex on synthetic:lognormal [drift, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.405 s
+  throughput  6.735 Mops/s
+  latency     p50 100 ns  p99 1100 ns  p99.9 4900 ns
+  memory      index 2.34 MB  data 45.58 MB  (process peak 135 MB)
+alex on synthetic:lognormal [drift, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.415 s
+  throughput  7.950 Mops/s
+  latency     p50 100 ns  p99 800 ns  p99.9 7900 ns
+  memory      index 2.26 MB  data 45.47 MB  (process peak 143 MB)
+alex on synthetic:lognormal [drift, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.420 s
+  throughput  6.868 Mops/s
+  latency     p50 100 ns  p99 1100 ns  p99.9 4900 ns
+  memory      index 1.91 MB  data 45.54 MB  (process peak 143 MB)
+alex on synthetic:lognormal [regime, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.416 s
+  throughput  6.739 Mops/s
+  latency     p50 100 ns  p99 900 ns  p99.9 6700 ns
+  memory      index 2.87 MB  data 45.87 MB  (process peak 135 MB)
+alex on synthetic:lognormal [regime, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.419 s
+  throughput  7.080 Mops/s
+  latency     p50 100 ns  p99 800 ns  p99.9 4600 ns
+  memory      index 2.63 MB  data 45.93 MB  (process peak 135 MB)
+alex on synthetic:lognormal [regime, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.406 s
+  throughput  6.841 Mops/s
+  latency     p50 100 ns  p99 600 ns  p99.9 5600 ns
+  memory      index 2.53 MB  data 45.85 MB  (process peak 143 MB)
+alex on synthetic:lognormal [regime, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.409 s
+  throughput  7.067 Mops/s
+  latency     p50 100 ns  p99 600 ns  p99.9 5200 ns
+  memory      index 2.32 MB  data 45.84 MB  (process peak 143 MB)
+alex on synthetic:lognormal [regime, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.418 s
+  throughput  6.911 Mops/s
+  latency     p50 100 ns  p99 500 ns  p99.9 5400 ns
+  memory      index 2.03 MB  data 45.63 MB  (process peak 135 MB)
+alex on synthetic:lognormal [regime, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.420 s
+  throughput  7.217 Mops/s
+  latency     p50 100 ns  p99 500 ns  p99.9 4700 ns
+  memory      index 1.90 MB  data 45.61 MB  (process peak 135 MB)
+alex on synthetic:lognormal [regime, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.423 s
+  throughput  7.825 Mops/s
+  latency     p50 100 ns  p99 900 ns  p99.9 6800 ns
+  memory      index 3.01 MB  data 46.62 MB  (process peak 135 MB)
+alex on synthetic:lognormal [regime, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.422 s
+  throughput  7.656 Mops/s
+  latency     p50 100 ns  p99 900 ns  p99.9 5100 ns
+  memory      index 2.75 MB  data 46.21 MB  (process peak 135 MB)
+alex on synthetic:lognormal [regime, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.410 s
+  throughput  7.815 Mops/s
+  latency     p50 100 ns  p99 800 ns  p99.9 5100 ns
+  memory      index 2.65 MB  data 46.62 MB  (process peak 143 MB)
+alex on synthetic:lognormal [regime, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.410 s
+  throughput  7.217 Mops/s
+  latency     p50 100 ns  p99 900 ns  p99.9 4900 ns
+  memory      index 2.48 MB  data 46.59 MB  (process peak 143 MB)
+alex on synthetic:lognormal [regime, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.426 s
+  throughput  8.045 Mops/s
+  latency     p50 100 ns  p99 500 ns  p99.9 6500 ns
+  memory      index 2.16 MB  data 46.10 MB  (process peak 143 MB)
+alex on synthetic:lognormal [regime, 1000000 init, 2000000 ops, 50% inserts]
+  bulk load   0.421 s
+  throughput  7.495 Mops/s
+  latency     p50 100 ns  p99 700 ns  p99.9 5700 ns
+  memory      index 2.03 MB  data 46.05 MB  (process peak 143 MB)
+results appended to results/windows/drift_1M_64KB.csv and results/windows/drift_1M_64KB_series.csv

@@ -1,0 +1,12 @@
+In file included from third_party/ALEX/src/core/alex_fanout_tree.h:13,
+                 from third_party/ALEX/src/core/alex.h:39,
+                 from src/alex_reference.h:8,
+                 from src/bench.cpp:33:
+third_party/ALEX/src/core/alex_nodes.h: In instantiation of ‘bool alex::AlexDataNode<T, P, Compare, Alloc, allow_duplicates>::catastrophic_cost() const [with T = long unsigned int; P = long unsigned int; Compare = alex::AlexCompare; Alloc = std::allocator<std::pair<long unsigned int, long unsigned int> >; bool allow_duplicates = true]’:
+third_party/ALEX/src/core/alex_nodes.h:1685:35:   required from ‘std::pair<int, int> alex::AlexDataNode<T, P, Compare, Alloc, allow_duplicates>::insert(const T&, const P&) [with T = long unsigned int; P = long unsigned int; Compare = alex::AlexCompare; Alloc = std::allocator<std::pair<long unsigned int, long unsigned int> >; bool allow_duplicates = true]’
+third_party/ALEX/src/core/alex.h:1147:43:   required from ‘std::pair<alex::Alex<T, P, Compare, Alloc, allow_duplicates>::Iterator, bool> alex::Alex<T, P, Compare, Alloc, allow_duplicates>::insert(const T&, const P&) [with T = long unsigned int; P = long unsigned int; Compare = alex::AlexCompare; Alloc = std::allocator<std::pair<long unsigned int, long unsigned int> >; bool allow_duplicates = true]’
+src/alex_reference.h:36:61:   required from here
+third_party/ALEX/src/core/alex_nodes.h:1670:33: warning: suggest parentheses around ‘&&’ within ‘||’ [-Wparentheses]
+ 1670 |     return this->model_.a_ != 0 && shifts_per_insert() > 100 || expected_avg_shifts_ > 100;
+      |            ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+cc1plus: note: unrecognized command-line option ‘-Wno-logical-op-parentheses’ may have been intended to silence earlier diagnostics

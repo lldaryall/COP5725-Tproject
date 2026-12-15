@@ -1,0 +1,173 @@
+dataset                     n   node B     pattern    data nodes ref|ours  model ref|ours   splits ref|ours   index MB ref|ours  ok
+-----------------------------------------------------------------------------------------------------------------------------------
+synthetic:lognormal    200000    65536      append            13272|13294           67|68            89|111           3.04|2.70  yes
+synthetic:lognormal    200000    65536       drift            13655|13711         298|306           473|529           3.07|2.64  yes
+synthetic:lognormal    200000    65536    hotrange            13509|13524         111|117           327|342           3.09|2.66  yes
+synthetic:lognormal    200000    65536  writeheavy            13354|13351         130|129           172|169           3.07|2.64  yes
+synthetic:lognormal    200000    65536   writeonly            13520|13513         222|221           338|331           3.11|2.67  yes
+synthetic:lognormal    200000 16777216      append              3611|3611           14|14             31|31           2.89|2.77  yes
+synthetic:lognormal    200000 16777216       drift              4080|4135           14|14           501|556           1.51|1.39  yes
+synthetic:lognormal    200000 16777216    hotrange              3607|3606           14|14             28|27           1.84|1.72  yes
+synthetic:lognormal    200000 16777216  writeheavy              3638|3639           14|14             59|60           2.89|2.78  yes
+synthetic:lognormal    200000 16777216   writeonly              3663|3663           14|14             84|84           2.90|2.78  yes
+synthetic:lognormal   2000000    65536      append            14157|14311         143|143           383|537           3.32|2.93  yes
+synthetic:lognormal   2000000    65536       drift            14219|14250         362|370           446|477           3.20|2.75  yes
+synthetic:lognormal   2000000    65536    hotrange            14516|14733         316|332           743|960           3.35|2.92  yes
+synthetic:lognormal   2000000    65536  writeheavy            14221|14218         165|165           448|445           3.29|2.83  yes
+synthetic:lognormal   2000000    65536   writeonly            14337|14323         222|220           564|550           3.33|2.88  yes
+synthetic:lognormal   2000000 16777216      append              3212|3212             5|5             63|63           4.90|4.79  yes
+synthetic:lognormal   2000000 16777216       drift              3226|3242            5|15             78|94         17.48|17.42  yes
+synthetic:lognormal   2000000 16777216    hotrange              3243|3241             6|6             95|93         17.52|17.41  yes
+synthetic:lognormal   2000000 16777216  writeheavy              3231|3232             5|5             83|84           4.90|4.80  yes
+synthetic:lognormal   2000000 16777216   writeonly              3262|3259             5|5           114|111           4.94|4.83  yes
+synthetic:normal       200000    65536      append              5302|5347         211|214           205|250           1.19|1.22  yes
+synthetic:normal       200000    65536       drift              5313|5392         162|170           217|296           1.19|1.03  yes
+synthetic:normal       200000    65536    hotrange              5333|5348         223|221           237|252           1.20|1.02  yes
+synthetic:normal       200000    65536  writeheavy              5379|5380         275|274           283|284           1.21|1.03  yes
+synthetic:normal       200000    65536   writeonly              5425|5420         316|309           329|324           1.22|1.04  yes
+synthetic:normal       200000 16777216      append            15327|15325           10|10           293|291           5.29|4.80  yes
+synthetic:normal       200000 16777216       drift            15567|15642           10|10           534|609          5.34|11.14  yes
+synthetic:normal       200000 16777216    hotrange            15490|15527           10|10           457|494          7.42|19.51  yes
+synthetic:normal       200000 16777216  writeheavy            15544|15544           10|10           511|511           4.28|3.79  yes
+synthetic:normal       200000 16777216   writeonly            15816|15813           10|10           783|780           4.34|3.83  yes
+synthetic:normal      2000000    65536      append              1612|1587             7|7           311|286           0.54|0.48  yes
+synthetic:normal      2000000    65536       drift              1528|1550             1|1           228|250           0.38|0.34  yes
+synthetic:normal      2000000    65536    hotrange              1524|1525           27|27           224|225           0.39|0.34  yes
+synthetic:normal      2000000    65536  writeheavy              1401|1404             1|1           101|104           0.32|0.28  yes
+synthetic:normal      2000000    65536   writeonly              1512|1514             1|1           212|214           0.38|0.33  yes
+synthetic:normal      2000000 16777216      append                703|662             2|1             53|12          33.70|0.15  yes (ref larger)
+synthetic:normal      2000000 16777216       drift                684|696             1|1             35|47           0.16|0.16  yes
+synthetic:normal      2000000 16777216    hotrange                661|661             1|1             12|12           0.27|0.25  yes
+synthetic:normal      2000000 16777216  writeheavy                664|665             1|1             15|16           0.15|0.15  yes
+synthetic:normal      2000000 16777216   writeonly                654|654             1|1               5|5           0.15|0.13  yes
+synthetic:sequential   200000    65536      append            10118|10126           33|33             20|27           2.26|1.94  yes (ref errors)
+synthetic:sequential   200000    65536       drift            10122|10123           33|33             31|31           2.26|1.94  yes
+synthetic:sequential   200000    65536    hotrange            10116|10117           33|33             25|25           2.27|1.94  yes
+synthetic:sequential   200000    65536  writeheavy            10115|10116           33|33             24|24           2.25|1.93  yes
+synthetic:sequential   200000    65536   writeonly            10132|10133           33|33             41|41           2.27|1.94  yes
+synthetic:sequential   200000 16777216      append                    6|6             1|1               1|1           0.00|0.00  yes
+synthetic:sequential   200000 16777216       drift                    6|6             1|1               5|5           0.00|0.00  yes
+synthetic:sequential   200000 16777216    hotrange                    2|2             1|1               1|1           0.00|0.00  yes
+synthetic:sequential   200000 16777216  writeheavy                    1|1             0|0               0|0           0.00|0.00  yes
+synthetic:sequential   200000 16777216   writeonly                    1|1             0|0               0|0           0.00|0.00  yes
+synthetic:sequential  2000000    65536      append              1566|1616         257|258           119|169           0.43|0.39  yes (ref errors)
+synthetic:sequential  2000000    65536       drift              1514|1514         257|257             74|74           0.35|0.30  yes
+synthetic:sequential  2000000    65536    hotrange              1475|1475         257|257             35|35           0.34|0.29  yes
+synthetic:sequential  2000000    65536  writeheavy              1477|1477         257|257             37|37           0.34|0.29  yes
+synthetic:sequential  2000000    65536   writeonly              1703|1703         257|257           263|263           0.39|0.33  yes
+synthetic:sequential  2000000 16777216      append                  15|15             1|1               1|1           0.01|0.01  yes
+synthetic:sequential  2000000 16777216       drift                  41|38             1|1             34|31           0.01|0.01  yes
+synthetic:sequential  2000000 16777216    hotrange                  18|18             1|1             11|11           0.01|0.01  yes
+synthetic:sequential  2000000 16777216  writeheavy                    7|7             1|1               0|0           0.00|0.00  yes
+synthetic:sequential  2000000 16777216   writeonly                    7|7             1|1               0|0           0.00|0.00  yes
+synthetic:uniform      200000    65536      append            18669|18703           34|36            75|109           4.30|3.83  yes
+synthetic:uniform      200000    65536       drift            19119|19206           33|33           526|613           4.27|3.67  yes
+synthetic:uniform      200000    65536    hotrange            18809|18822           34|34           216|229           4.32|3.72  yes
+synthetic:uniform      200000    65536  writeheavy            18755|18753           33|33           162|160           4.30|3.70  yes
+synthetic:uniform      200000    65536   writeonly            18935|18926           33|33           342|333           4.38|3.78  yes
+synthetic:uniform      200000 16777216      append                    4|3             1|1               2|1           0.00|0.00  yes
+synthetic:uniform      200000 16777216       drift                  27|33             1|1             26|32           0.01|0.04  yes
+synthetic:uniform      200000 16777216    hotrange                  16|16             1|1             15|15           0.01|0.01  yes
+synthetic:uniform      200000 16777216  writeheavy                    1|1             0|0               0|0           0.00|0.00  yes
+synthetic:uniform      200000 16777216   writeonly                    1|1             0|0               0|0           0.00|0.00  yes
+synthetic:uniform     2000000    65536      append            11953|11918         263|263           539|504           2.93|2.53  yes
+synthetic:uniform     2000000    65536       drift            12177|12226         257|257           764|813           2.73|2.38  yes
+synthetic:uniform     2000000    65536    hotrange            12033|12152         257|257           620|739           2.79|2.44  yes
+synthetic:uniform     2000000    65536  writeheavy            11829|11826         257|257           416|413           2.71|2.33  yes
+synthetic:uniform     2000000    65536   writeonly            12029|12033         257|257           616|620           2.77|2.39  yes
+synthetic:uniform     2000000 16777216      append                    4|4             1|1               0|0           0.00|0.00  yes
+synthetic:uniform     2000000 16777216       drift                 74|115             1|1            71|112           0.02|0.03  yes
+synthetic:uniform     2000000 16777216    hotrange                  22|21             1|1             19|18           0.02|0.02  yes
+synthetic:uniform     2000000 16777216  writeheavy                    3|3             1|1               0|0           0.00|0.00  yes
+synthetic:uniform     2000000 16777216   writeonly                    4|4             1|1               1|1           0.00|0.00  yes
+
+reference ALEX correctness errors (its bugs, not ours; see the comment at bench_reference in this script):
+  synthetic:sequential|200000|65536|append: reference had 2 lookup/verify error(s); ours had 0
+  synthetic:sequential|2000000|65536|append: reference had 1 lookup/verify error(s); ours had 0
+
+reference ALEX more than 3.0x larger than ours (its lopsided-split growth; see the comment above the index-bytes check):
+  synthetic:normal|2000000|16777216|append: ref vs ours splits 53 vs 12; index bytes 33700784 vs 149328
+
+expansions (not comparable: the reference only harvests a node's expansions when it later restructures)
+  synthetic:lognormal|200000|65536|append              ref expand_and_scales=       27  ours expansions=     4572  retrains 48|52
+  synthetic:lognormal|200000|65536|drift               ref expand_and_scales=     2186  ours expansions=     5256  retrains 79|90
+  synthetic:lognormal|200000|65536|hotrange            ref expand_and_scales=     1470  ours expansions=     7937  retrains 68|81
+  synthetic:lognormal|200000|65536|writeheavy          ref expand_and_scales=       32  ours expansions=    10863  retrains 92|95
+  synthetic:lognormal|200000|65536|writeonly           ref expand_and_scales=      118  ours expansions=    23911  retrains 132|140
+  synthetic:lognormal|200000|16777216|append           ref expand_and_scales=        0  ours expansions=     1266  retrains 19|19
+  synthetic:lognormal|200000|16777216|drift            ref expand_and_scales=     2806  ours expansions=     8319  retrains 76|88
+  synthetic:lognormal|200000|16777216|hotrange         ref expand_and_scales=        9  ours expansions=     1248  retrains 21|22
+  synthetic:lognormal|200000|16777216|writeheavy       ref expand_and_scales=        7  ours expansions=     2959  retrains 29|29
+  synthetic:lognormal|200000|16777216|writeonly        ref expand_and_scales=       18  ours expansions=     6396  retrains 34|37
+  synthetic:lognormal|2000000|65536|append             ref expand_and_scales=       17  ours expansions=    13811  retrains 675|723
+  synthetic:lognormal|2000000|65536|drift              ref expand_and_scales=     1790  ours expansions=     7040  retrains 311|329
+  synthetic:lognormal|2000000|65536|hotrange           ref expand_and_scales=     2187  ours expansions=    15891  retrains 897|972
+  synthetic:lognormal|2000000|65536|writeheavy         ref expand_and_scales=       83  ours expansions=    18765  retrains 879|894
+  synthetic:lognormal|2000000|65536|writeonly          ref expand_and_scales=      358  ours expansions=    33467  retrains 1015|1047
+  synthetic:lognormal|2000000|16777216|append          ref expand_and_scales=       16  ours expansions=     2691  retrains 156|152
+  synthetic:lognormal|2000000|16777216|drift           ref expand_and_scales=      123  ours expansions=      615  retrains 14|15
+  synthetic:lognormal|2000000|16777216|hotrange        ref expand_and_scales=       23  ours expansions=     2666  retrains 144|149
+  synthetic:lognormal|2000000|16777216|writeheavy      ref expand_and_scales=       18  ours expansions=     4176  retrains 197|197
+  synthetic:lognormal|2000000|16777216|writeonly       ref expand_and_scales=       72  ours expansions=     7506  retrains 218|228
+  synthetic:normal|200000|65536|append                 ref expand_and_scales=       21  ours expansions=     3212  retrains 89|98
+  synthetic:normal|200000|65536|drift                  ref expand_and_scales=     1018  ours expansions=     2144  retrains 63|81
+  synthetic:normal|200000|65536|hotrange               ref expand_and_scales=      229  ours expansions=     3345  retrains 96|106
+  synthetic:normal|200000|65536|writeheavy             ref expand_and_scales=       29  ours expansions=     5744  retrains 119|120
+  synthetic:normal|200000|65536|writeonly              ref expand_and_scales=       93  ours expansions=    11029  retrains 152|159
+  synthetic:normal|200000|16777216|append              ref expand_and_scales=       19  ours expansions=     6616  retrains 119|119
+  synthetic:normal|200000|16777216|drift               ref expand_and_scales=     2585  ours expansions=     6814  retrains 81|94
+  synthetic:normal|200000|16777216|hotrange            ref expand_and_scales=      818  ours expansions=     8128  retrains 141|148
+  synthetic:normal|200000|16777216|writeheavy          ref expand_and_scales=       80  ours expansions=    15074  retrains 206|211
+  synthetic:normal|200000|16777216|writeonly           ref expand_and_scales=      264  ours expansions=    30246  retrains 291|302
+  synthetic:normal|2000000|65536|append                ref expand_and_scales=     1503  ours expansions=     3523  retrains 511|169
+  synthetic:normal|2000000|65536|drift                 ref expand_and_scales=      341  ours expansions=      656  retrains 45|25
+  synthetic:normal|2000000|65536|hotrange              ref expand_and_scales=      153  ours expansions=     1407  retrains 49|49
+  synthetic:normal|2000000|65536|writeheavy            ref expand_and_scales=        5  ours expansions=     1559  retrains 42|40
+  synthetic:normal|2000000|65536|writeonly             ref expand_and_scales=      186  ours expansions=     2921  retrains 32|33
+  synthetic:normal|2000000|16777216|append             ref expand_and_scales=       60  ours expansions=      650  retrains 49|18
+  synthetic:normal|2000000|16777216|drift              ref expand_and_scales=      111  ours expansions=      283  retrains 14|16
+  synthetic:normal|2000000|16777216|hotrange           ref expand_and_scales=       26  ours expansions=      648  retrains 24|24
+  synthetic:normal|2000000|16777216|writeheavy         ref expand_and_scales=        1  ours expansions=      793  retrains 19|19
+  synthetic:normal|2000000|16777216|writeonly          ref expand_and_scales=        8  ours expansions=     1489  retrains 13|13
+  synthetic:sequential|200000|65536|append             ref expand_and_scales=      139  ours expansions=     5530  retrains 21|20
+  synthetic:sequential|200000|65536|drift              ref expand_and_scales=        7  ours expansions=    11951  retrains 26|26
+  synthetic:sequential|200000|65536|hotrange           ref expand_and_scales=        6  ours expansions=    12270  retrains 25|25
+  synthetic:sequential|200000|65536|writeheavy         ref expand_and_scales=        6  ours expansions=    12226  retrains 21|21
+  synthetic:sequential|200000|65536|writeonly          ref expand_and_scales=       22  ours expansions=    23642  retrains 49|49
+  synthetic:sequential|200000|16777216|append          ref expand_and_scales=       33  ours expansions=       97  retrains 2|2
+  synthetic:sequential|200000|16777216|drift           ref expand_and_scales=        0  ours expansions=        4  retrains 0|0
+  synthetic:sequential|200000|16777216|hotrange        ref expand_and_scales=        0  ours expansions=        0  retrains 0|0
+  synthetic:sequential|200000|16777216|writeheavy      ref expand_and_scales=        0  ours expansions=        1  retrains 0|0
+  synthetic:sequential|200000|16777216|writeonly       ref expand_and_scales=        0  ours expansions=        2  retrains 0|0
+  synthetic:sequential|2000000|65536|append            ref expand_and_scales=     1421  ours expansions=     3853  retrains 46|46
+  synthetic:sequential|2000000|65536|drift             ref expand_and_scales=       68  ours expansions=     1919  retrains 5|5
+  synthetic:sequential|2000000|65536|hotrange          ref expand_and_scales=       27  ours expansions=     1775  retrains 7|7
+  synthetic:sequential|2000000|65536|writeheavy        ref expand_and_scales=       30  ours expansions=     1828  retrains 5|5
+  synthetic:sequential|2000000|65536|writeonly         ref expand_and_scales=      264  ours expansions=     3149  retrains 5|5
+  synthetic:sequential|2000000|16777216|append         ref expand_and_scales=       73  ours expansions=      210  retrains 6|6
+  synthetic:sequential|2000000|16777216|drift          ref expand_and_scales=        4  ours expansions=       18  retrains 0|0
+  synthetic:sequential|2000000|16777216|hotrange       ref expand_and_scales=        0  ours expansions=       12  retrains 0|0
+  synthetic:sequential|2000000|16777216|writeheavy     ref expand_and_scales=        0  ours expansions=        7  retrains 0|0
+  synthetic:sequential|2000000|16777216|writeonly      ref expand_and_scales=        0  ours expansions=       14  retrains 0|0
+  synthetic:uniform|200000|65536|append                ref expand_and_scales=       11  ours expansions=     5952  retrains 40|46
+  synthetic:uniform|200000|65536|drift                 ref expand_and_scales=     2934  ours expansions=     8546  retrains 63|78
+  synthetic:uniform|200000|65536|hotrange              ref expand_and_scales=      934  ours expansions=     7773  retrains 49|51
+  synthetic:uniform|200000|65536|writeheavy            ref expand_and_scales=       23  ours expansions=    15123  retrains 77|79
+  synthetic:uniform|200000|65536|writeonly             ref expand_and_scales=      157  ours expansions=    33708  retrains 146|154
+  synthetic:uniform|200000|16777216|append             ref expand_and_scales=        2  ours expansions=       28  retrains 4|1
+  synthetic:uniform|200000|16777216|drift              ref expand_and_scales=       31  ours expansions=       71  retrains 4|8
+  synthetic:uniform|200000|16777216|hotrange           ref expand_and_scales=        4  ours expansions=       13  retrains 1|2
+  synthetic:uniform|200000|16777216|writeheavy         ref expand_and_scales=        0  ours expansions=        1  retrains 0|0
+  synthetic:uniform|200000|16777216|writeonly          ref expand_and_scales=        0  ours expansions=        2  retrains 0|0
+  synthetic:uniform|2000000|65536|append               ref expand_and_scales=     1469  ours expansions=    12358  retrains 1096|731
+  synthetic:uniform|2000000|65536|drift                ref expand_and_scales=     2281  ours expansions=    11350  retrains 422|424
+  synthetic:uniform|2000000|65536|hotrange             ref expand_and_scales=     1432  ours expansions=    12375  retrains 774|815
+  synthetic:uniform|2000000|65536|writeheavy           ref expand_and_scales=       79  ours expansions=    15689  retrains 752|763
+  synthetic:uniform|2000000|65536|writeonly            ref expand_and_scales=      413  ours expansions=    27753  retrains 862|879
+  synthetic:uniform|2000000|16777216|append            ref expand_and_scales=       31  ours expansions=       40  retrains 3|1
+  synthetic:uniform|2000000|16777216|drift             ref expand_and_scales=        6  ours expansions=       72  retrains 3|12
+  synthetic:uniform|2000000|16777216|hotrange          ref expand_and_scales=       15  ours expansions=       26  retrains 3|5
+  synthetic:uniform|2000000|16777216|writeheavy        ref expand_and_scales=        0  ours expansions=        3  retrains 0|0
+  synthetic:uniform|2000000|16777216|writeonly         ref expand_and_scales=        1  ours expansions=        5  retrains 0|0
+
+write path: same keys, no errors, and structure within 3.0x of the reference in all 80 configurations

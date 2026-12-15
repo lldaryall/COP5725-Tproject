@@ -1,0 +1,20 @@
+dataset                         n    node B  model/data nodes: ref | exact-fit | default-fit  Mops ref   ours  exact
+synthetic:lognormal        100000  16777216  11/6150 | 11/6150 | 11/6150                         34.17  31.83  yes
+synthetic:lognormal        100000     65536  14/12273 | 14/12273 | 14/12273                      29.10  27.40  yes
+synthetic:lognormal       1000000  16777216  5/3134 | 5/3134 | 5/3134                            17.13  16.64  yes
+synthetic:lognormal       1000000     65536  17/11367 | 17/11367 | 17/11367                      16.91  14.95  yes
+synthetic:normal           100000  16777216  12/14937 | 12/14937 | 12/14937                      39.37  36.47  yes
+synthetic:normal           100000     65536  40/5002 | 40/5002 | 40/5003                         35.77  33.43  yes
+synthetic:normal          1000000  16777216  1/208 | 1/208 | 1/208                               19.58  19.11  yes
+synthetic:normal          1000000     65536  2/4423 | 2/4423 | 2/4423                            17.63  17.36  yes
+synthetic:sequential       100000  16777216  0/1 | 0/1 | 0/1                                     89.99  78.82  yes
+synthetic:sequential       100000     65536  33/64 | 33/64 | 33/64                               50.34  46.34  yes
+synthetic:sequential      1000000  16777216  1/2 | 1/2 | 1/2                                     27.77  26.97  yes
+synthetic:sequential      1000000     65536  257/512 | 257/512 | 257/512                         21.39  19.35  yes
+synthetic:uniform          100000  16777216  0/1 | 0/1 | 0/1                                     48.77  43.96  yes
+synthetic:uniform          100000     65536  34/19985 | 34/19985 | 34/19985                      32.90  29.88  yes
+synthetic:uniform         1000000  16777216  1/2 | 1/2 | 1/2                                     21.94  18.73  yes
+synthetic:uniform         1000000     65536  259/10240 | 259/10240 | 259/10240                   14.61  13.27  yes
+
+default fit: structure identical to the reference in 47/48 runs
+exact fit: structure matches the reference in all cases

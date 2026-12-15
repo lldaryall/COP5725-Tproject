@@ -1,0 +1,84 @@
+
+=== synthetic:lognormal, 1,000,000 keys bulk loaded, 50% inserts (median of up to 3 seeds) ===
+
+1. Throughput (Mops/s)
+
+config                  stdmap         btree          alex  alex-noadapt  adapt/noadapt  ALEX/B+
+------------------------------------------------------------------------------------------------
+hot_w0.1                  2.08          4.55          6.27          3.54          1.77x    1.38x
+hot_w0.01                 2.02          4.60          5.77          0.07         77.29x    1.25x
+hot_w0.001                2.01          4.73          5.89          0.04        131.39x    1.25x
+drift_r0                  2.14          6.35          6.04          0.94          6.40x    0.95x
+drift_r0.01               1.87          6.43          6.51          0.23         28.33x    1.01x
+drift_r0.1                2.43          7.00          7.50          3.59          2.09x    1.07x
+drift_r0.5                2.96          7.05          6.39          1.43          4.47x    0.91x
+drift_r2                  3.09          6.80          7.81          0.02        326.94x    1.15x
+regime_append             2.41          5.82          8.29          8.68          0.95x    1.42x
+regime_band               1.89          5.38          6.99          3.09          2.27x    1.30x
+
+2. ALEX structure at the end of the run (on = adaptation on, off = --alex-adapt 0)
+
+config                  data nodes            splits        expansions          retrains          root exp        index MB        p99 ns
+                          on / off          on / off          on / off          on / off          on / off        on / off      on / off
+----------------------------------------------------------------------------------------------------------------------------------------
+hot_w0.1             3591 / 3501        109 / 0          4777 / 4820        259 / 0             0 / 0        17.4 / 2.7      600 / 6500 
+hot_w0.01            3619 / 3501        137 / 0          4757 / 4788        260 / 0             0 / 0        17.4 / 2.7      600 / 168100
+hot_w0.001           4146 / 3501        687 / 0          5709 / 4778        318 / 0             0 / 0        17.6 / 2.7      500 / 248200
+drift_r0             3648 / 3502        193 / 0           549 / 381          47 / 0             0 / 0         4.9 / 2.7      500 / 24200
+drift_r0.01          3610 / 3501        140 / 0           337 / 141          34 / 0             0 / 0         5.0 / 2.7      500 / 90400
+drift_r0.1           3669 / 3501        168 / 0           494 / 180          46 / 0             0 / 0         4.8 / 2.7      400 / 5900 
+drift_r0.5           3709 / 3501        208 / 0           237 / 183          18 / 0             0 / 0        17.5 / 2.7      500 / 12600
+drift_r2             4359 / 3503        856 / 0          8807 / 2623        372 / 0             2 / 2        17.7 / 9.0      500 / 312800
+regime_append        3591 / 3502         95 / 0          4760 / 4810        252 / 0             1 / 1        17.4 / 4.8      500 / 600  
+regime_band          3643 / 3501        143 / 0          4791 / 4788        263 / 0             0 / 0         9.1 / 2.7      500 / 8000 
+
+3. Stability over the run's windows (median over seeds)
+
+config          series         late/early min/median     CV   dips  verdict
+---------------------------------------------------------------------------
+hot_w0.1        stdmap               0.92       0.64   0.10     0%  steady
+hot_w0.1        btree                1.12       0.63   0.09     0%  steady
+hot_w0.1        alex                 0.90       0.18   0.27     8%  thrashing
+hot_w0.1        alex-noadapt         0.18       0.14   0.54    23%  thrashing (2/3 seeds)
+hot_w0.01       stdmap               0.86       0.63   0.11     0%  steady
+hot_w0.01       btree                1.33       0.57   0.11     0%  steady
+hot_w0.01       alex                 0.54       0.11   0.28     7%  thrashing
+hot_w0.01       alex-noadapt         0.00       0.13   1.76    39%  thrashing
+hot_w0.001      stdmap               0.86       0.70   0.10     0%  steady
+hot_w0.001      btree                1.03       0.66   0.06     0%  steady
+hot_w0.001      alex                 0.72       0.28   0.20     1%  degrading
+hot_w0.001      alex-noadapt         0.00       0.14   2.24    36%  thrashing
+drift_r0        stdmap               0.56       0.71   0.23     0%  degrading
+drift_r0        btree                0.71       0.79   0.12     0%  degrading
+drift_r0        alex                 0.70       0.33   0.30     1%  degrading
+drift_r0        alex-noadapt         0.08       0.29   1.12     8%  thrashing (2/3 seeds)
+drift_r0.01     stdmap               0.54       0.77   0.21     0%  degrading
+drift_r0.01     btree                0.72       0.71   0.12     0%  degrading
+drift_r0.01     alex                 0.76       0.56   0.26     0%  steady (2/3 seeds)
+drift_r0.01     alex-noadapt         0.01       0.17   1.68    30%  thrashing (2/3 seeds)
+drift_r0.1      stdmap               0.82       0.70   0.11     0%  steady (2/3 seeds)
+drift_r0.1      btree                1.00       0.78   0.06     0%  steady
+drift_r0.1      alex                 0.98       0.67   0.14     0%  steady
+drift_r0.1      alex-noadapt         0.37       0.15   0.52    29%  thrashing
+drift_r0.5      stdmap               0.86       0.64   0.07     0%  steady
+drift_r0.5      btree                1.00       0.80   0.05     0%  steady
+drift_r0.5      alex                 0.79       0.46   0.22     1%  steady
+drift_r0.5      alex-noadapt         0.92       0.04   0.73    36%  thrashing
+drift_r2        stdmap               1.01       0.75   0.04     0%  steady
+drift_r2        btree                1.13       0.72   0.08     0%  steady
+drift_r2        alex                 0.97       0.38   0.23     1%  steady
+drift_r2        alex-noadapt         0.01       0.05   1.15    45%  thrashing
+regime_append   stdmap               2.05       0.55   0.35     0%  steady
+regime_append   btree                1.99       0.41   0.26     2%  steady
+regime_append   alex                 1.15       0.18   0.33     7%  thrashing
+regime_append   alex-noadapt         1.12       0.10   0.33     7%  thrashing
+regime_band     stdmap               0.83       0.77   0.15     0%  steady
+regime_band     btree                1.50       0.48   0.15     1%  steady
+regime_band     alex                 0.71       0.22   0.28     6%  thrashing (2/3 seeds)
+regime_band     alex-noadapt         0.13       0.08   0.62    41%  thrashing (2/3 seeds)
+
+verdicts: degrading = last 10% of windows < 75% of first 10%; thrashing = CV > 0.25 and >= 5% of windows below half the median.
+dips = share of windows below half the run's median throughput.
+
+lookup/verification errors across all runs: 0; insert draws that fell back to the dataset pool: 0
+plots written to results/windows/plots_1M/
